@@ -1,0 +1,9 @@
+# Core runtime deps for the Skydive clone
+mss>=9.0.1              # fast cross-platform screen capture
+Pillow>=10.0            # frame encoding / downscaling
+pynput>=1.7.6           # global hotkeys + input injection (mouse/keyboard)
+pyautogui>=0.9.54       # high-level input actions (clicks/scroll/keys)
+openai>=1.30            # OpenAI-compatible client (also works with OpenRouter/local)
+numpy>=1.26             # frame diffing (delta-triggered capture)
+sounddevice>=0.4.6      # mic streaming (optional, voice mode)
+webrtcvad-wheels>=2.0   # voice activity detection (optional, voice mode)
